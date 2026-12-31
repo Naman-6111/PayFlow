@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PayFlow — payments, checked properly</title>
+    <meta name="description" content="PayFlow takes payments with Stripe and screens every order for fraud before charging." />
+    <script>
+      // Set the theme before React loads so there's no light-mode flash.
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('payflow_theme') || 'dark';
+      } catch (e) { /* private mode etc. — dark default is fine */ }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>html{background:#0a101d}html[data-theme="light"]{background:#eef2f6}</style>
+  </head>
+  <body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+</html>

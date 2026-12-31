@@ -1,0 +1,33 @@
+{
+  "best_model": "random_forest",
+  "features": [
+    "amount",
+    "amount_log",
+    "amount_per_item",
+    "hour",
+    "day_of_week",
+    "hour_is_night",
+    "items_count",
+    "user_txn_count_1h",
+    "user_txn_count_24h",
+    "user_avg_amount",
+    "amount_vs_user_avg_ratio",
+    "time_since_last_txn_min",
+    "failed_attempts_24h",
+    "is_international",
+    "is_new_device",
+    "velocity_ratio"
+  ],
+  "results": {
+    "logistic_regression": {
+      "test_roc_auc": 0.8597,
+      "cv_roc_auc": 0.8598
+    },
+    "random_forest": {
+      "test_roc_auc": 0.862,
+      "cv_roc_auc": 0.8751
+    }
+  },
+  "train_rows": 24000,
+  "test_rows": 6000
+}

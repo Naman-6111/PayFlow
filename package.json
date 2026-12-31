@@ -1,0 +1,14 @@
+{
+  "name": "payflow",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PayFlow — Intelligent Payment & Fraud Detection Platform (MERN + Stripe + ML)",
+  "scripts": {
+    "install-all": "npm --prefix server install && npm --prefix client install && pip install -r ml-service/requirements.txt",
+    "server": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "ml": "python ml-service/app.py",
+    "train": "python ml-service/train.py",
+    "seed": "npm --prefix server run seed"
+  }
+}

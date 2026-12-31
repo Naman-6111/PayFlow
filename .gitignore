@@ -1,0 +1,7 @@
+node_modules/
+.env
+client/dist/
+ml-service/model.pkl
+ml-service/__pycache__/
+*.log
+.DS_Store
